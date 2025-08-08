@@ -1,0 +1,12 @@
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRI 2025\METODOLOGIAS 1\Practicas_MDPI\Practica7\bin\Debug\Practica7.exe.config
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRI 2025\METODOLOGIAS 1\Practicas_MDPI\Practica7\bin\Debug\Practica7.exe
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRI 2025\METODOLOGIAS 1\Practicas_MDPI\Practica7\bin\Debug\Practica7.pdb
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRI 2025\METODOLOGIAS 1\Practicas_MDPI\Practica7\obj\Debug\Practica7.exe
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRI 2025\METODOLOGIAS 1\Practicas_MDPI\Practica7\obj\Debug\Practica7.pdb
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRI 2025\METODOLOGIAS 1\Practicas_MDPI\Practica7\obj\Debug\Practica7.csprojResolveAssemblyReference.cache
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRIMESTRE\METODOLOGIAS 1\Practicas_MDPI\Practica7\bin\Debug\Practica7.exe.config
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRIMESTRE\METODOLOGIAS 1\Practicas_MDPI\Practica7\bin\Debug\Practica7.exe
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRIMESTRE\METODOLOGIAS 1\Practicas_MDPI\Practica7\bin\Debug\Practica7.pdb
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRIMESTRE\METODOLOGIAS 1\Practicas_MDPI\Practica7\obj\Debug\Practica7.csprojResolveAssemblyReference.cache
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRIMESTRE\METODOLOGIAS 1\Practicas_MDPI\Practica7\obj\Debug\Practica7.exe
+C:\Users\tonel\OneDrive\Desktop\UNAJ\2025\1ER CUATRIMESTRE\METODOLOGIAS 1\Practicas_MDPI\Practica7\obj\Debug\Practica7.pdb
